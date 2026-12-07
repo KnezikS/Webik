@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <title>Jarda Kotlár</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+
+  [id] {
+      scroll-margin-top: 70px;
+    }
+
+    .nahled-foto {
+      width: 100%;
+      max-width: 420px;
+      height: 500px;
+      object-fit: cover;
+      cursor: pointer;
+    }
+
+    .velke-foto {
+      max-height: 75vh;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand navbar-light bg-light border-bottom sticky-top mb-4">
+    <div class="container">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link" href="#uvod">Legenda</a>
+        <a class="nav-link" href="#fotky1">Respekt a pokora</a>
+        <a class="nav-link" href="#fotky2">Petardy</a>
+        <a class="nav-link" href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <div id="uvod" class="text-center mb-5">
+      <h1 class="display-4 fw-bold">Jarda Kotlár</h1>
+      <p class="mt-3">
+        Toto je  <strong>Kotlár Security</strong>. 
+        <em>Nejlepší</em> a <em>největší</em> legenda a security v České Republice který <strong>strach a peníze nikdy neměl</strong>. 
+      </p>
+    </div>
+
+    <div id="fotky1" class="text-center mb-5">
+      <h2 class="mb-3">Jaroušek a jeho život ❤️</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRYdK2_KFniu9uPUqC6qoUEXpNKFFYHoNxP9j-uFRQrA&s=10" 
+           class="nahled-foto rounded border shadow-sm" 
+           data-bs-toggle="modal" 
+           data-bs-target="#modalFotky1"
+           alt="Fotky 1">
+    </div>
+
+    <div id="fotky2" class="text-center mb-5">
+      <h2 class="mb-3">Ruka 52 brácho 💪</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVVsnJa6t3_5DgJ-F6mRlxXwZfBF27N6d0CptToYMG41Ip32taaiocZ_r1&s=10" 
+           class="nahled-foto rounded border shadow-sm" 
+           data-bs-toggle="modal" 
+           data-bs-target="#modalFotky2"
+           alt="Fotky 2">
+    </div>
+
+    <div class="text-center mb-5">
+      <p>
+        Majitel a vynálezce legendárních hlášek: <strong>„VESTYLU", „Tenhle vlak už nezastavíš“, „Strach a peníze jsem nikdy neměl…“, „Není ostuda prohrát, ale zúčastnit se" </strong>. <p></p>
+        Naspíval jsem hit s názvem <a href="https://www.youtube.com/watch?v=PkF_dVolCqA" target="_blank" rel="noopener noreferrer">La Cosa Nostra</a>. S chábry děláme <a href="https://www.tiktok.com/@norisekmk4/video/7036386397149760774" target="_blank" rel="noopener noreferrer">grilovačky ve stylu</a>. Jsem legenda CLASHMMA.
+      </p>
+    </div>
+
+    <footer id="kontakt" class="border-top pt-4 pb-5">
+      <h3>Kontakt</h3>
+      <p class="mb-1"><strong>Jarda Kotlár</strong></p>
+      <p class="mb-1">Telefon: <em>+420 676 767 676</em></p>
+      <p>E-mail: <u>info@kotlaroriginal.cz</u></p>
+    </footer>
+
+  </div>
+
+  <div class="modal fade" id="modalFotky1" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark">
+        <div class="modal-header border-0">
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div id="slider1" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRYdK2_KFniu9uPUqC6qoUEXpNKFFYHoNxP9j-uFRQrA&s=10" class="d-block w-100 velke-foto">
+              </div>
+              <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYUu8GFrYaoQzCOeGaRGzSOPE1cpZOvppRUS3vqNUolw&s=10" class="d-block w-100 velke-foto">
+              </div>
+              <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOPhkVhCJjKZ3AHQdhTTaEh5F5avIgy1T1oXJhVBrrJQ&s=10" class="d-block w-100 velke-foto">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#slider1" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#slider1" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalFotky2" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark">
+        <div class="modal-header border-0">
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div id="slider2" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVVsnJa6t3_5DgJ-F6mRlxXwZfBF27N6d0CptToYMG41Ip32taaiocZ_r1&s=10" class="d-block w-100 velke-foto">
+              </div>
+              <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3gV8nvuh4eZ-DjjgWQ1FtY0MOqiZGR6dZmcusGjlUhQ&s=10" class="d-block w-100 velke-foto">
+              </div>
+              <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsmVdKGHEu15BvGYgm6IFmzbm-IijLUnazEBNFx66Mgw&s" class="d-block w-100 velke-foto">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#slider2" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#slider2" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
